@@ -1,0 +1,28 @@
+.container h1{
+    text-align: center;
+    margin-bottom: 20px;
+    width:100%;
+    background-color: black;
+    color :white
+}
+textarea{
+    width: 60%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+height:400px;
+    box-sizing: border-box;
+}
+
+button{
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: darkgray;
+}
